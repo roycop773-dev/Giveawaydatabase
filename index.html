@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Profit Option Giveaway Center</title>
+<style>
+    body {
+        background: linear-gradient(135deg, #0a0a23, #1a1a40);
+        color: white;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .box {
+        background: rgba(255,255,255,0.05);
+        padding: 35px;
+        border-radius: 20px;
+        width: 90%;
+        max-width: 350px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(0,0,0,0.4);
+        backdrop-filter: blur(8px);
+    }
+    input {
+        width: 90%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 10px;
+    }
+    button {
+        width: 95%;
+        padding: 14px;
+        background: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        margin-top: 15px;
+        cursor: pointer;
+        font-size: 17px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Welcome to Profit Option Giveaway Center</h2>
+    <p>Fill in your email and password to get access</p>
+
+    <form action="/login" method="POST">
+        <input type="text" name="username" placeholder="Enter Email" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+        <button type="submit">Continue</button>
+    </form>
+</div>
+
+</body>
+</html>
